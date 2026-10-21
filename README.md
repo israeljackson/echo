@@ -27,8 +27,8 @@ Echo is built from first principles to demonstrate the complete lifecycle of an 
 
 ```text
 [x] Phase 1: Environment Setup & Portfolio Architecture (v0.1)
-[ ] Phase 2: C Core, Console Utilities & Memory Architecture (v0.2)
-[ ] Phase 3: Dynamic Force/Motion Simulation Engine (v0.3)
+[x] Phase 2: C Core, Console Utilities & Memory Architecture (v0.2)
+[x] Phase 3: Dynamic Force/Motion Simulation Engine (v0.3)
 [ ] Phase 4: Simulated Cruise Control Engine (v0.4)
 [ ] Phase 5: Hardware Integration & Driver Layer (v0.8)
 [ ] Phase 6: Closed-Loop Telemetry & Physical Vehicle (v1.0 ⭐)
